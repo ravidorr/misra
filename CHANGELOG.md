@@ -8,6 +8,12 @@ All notable changes are documented here. Format follows [Keep a Changelog](https
 
 - A "Hidden (n)" switch beside "Starred (n)": a view of its own that lists every company the visitor hid, one row each with "Unhide" (a company with no open role is listed too, so it can be unhidden without finding one of its roles), and every open role they hid one by one, as cards at full strength with "Unhide" and no "New" flag. The Hidden view also puts the coverage card away with the filters; the Starred view keeps it. It reads the choices kept today (this browser, or the account) and stores nothing new; a role hidden only because its company is hidden is covered by the company's row, and a hidden role leaves the list when its posting closes (the database deletes the discard). Two WebMCP tools: `list_hidden` and `unhide_company`.
 
+## [0.94.10] - 2026-12-04
+
+### Security
+
+- Dev tooling only: pinned `katex` to 0.18.2 or later through an npm override (a transitive dependency of markdownlint-cli2, no patched release upstream yet), closing a low Dependabot alert about prototype pollution. No change to the pipeline or the site.
+
 ## [0.94.9] - 2026-11-28
 
 ### Changed
