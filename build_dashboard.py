@@ -596,7 +596,7 @@ def main() -> None:
     unfed = [x for x in companies if x["status"] != "ok"]
     untracked = sorted(x["name"] for x in unfed)
     groups = gap_groups(blocked, unfed, read_unresolved(everyone), companies, read_career_links(everyone))
-    gaps = {
+    gaps: dict[str, Any] = {
         "blocked": blocked,
         "untracked": untracked,
         "total": sum(g["count"] for g in groups),
