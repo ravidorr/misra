@@ -12,7 +12,7 @@ All notable changes are documented here. Format follows [Keep a Changelog](https
 
 ### Changed
 
-- Bumped `playwright` to 1.66.0 and `markdown-it-py` to 4.4.0 (Dependabot minor-and-patch group), in `pyproject.toml` and in the workflow `pip install` lines. No change to the pipeline or the site.
+- Bumped `playwright` to 1.66.0 and `markdown-it-py` to 4.4.0 (Dependabot minor-and-patch group), in `pyproject.toml` and in the workflow `pip install` lines. Vitest now skips the virtualenv, whose Playwright wheel ships `*.spec.ts` templates that are not our tests. No change to the pipeline or the site.
 
 ## [0.94.12] - 2026-12-19
 
