@@ -1,13 +1,13 @@
 [project]
 name = "misra"
-version = "0.94.13"
+version = "0.94.14"
 description = "Daily batch pipeline: crawls career pages, keeps history in SQLite, and emails a digest."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.12"
 dependencies = [
   "requests",
-  "playwright==1.66.0",
+  "playwright==1.66.1",
   "markdown-it-py==4.4.0",
 ]
 
